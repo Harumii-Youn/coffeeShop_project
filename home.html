@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="initial-scale=1, maximum-scale=1">
+  <title>Bean Boutique - Home page</title>
+  <meta name="keywords" content="coffee, boutique, brewing equipment, coffee events, Myanmar coffee">
+  <meta name="description" content="Bean Boutique - Your cozy corner for the best brews and good vibes. Premium coffee blends, brewing equipment, and coffee events.">
+  <meta name="author" content="Bean Boutique">
+  <link rel="stylesheet" type="text/css" href="bontique.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=EB+Garamond:ital,wght@1,400..800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fugaz+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Kablammo:MORF@16&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css">
+</head>
+
+<body>
+    <div id="welcomeModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Welcome to Bean Boutique! 🎉</h2>
+        <p>Get <strong>20% off</strong> your first order + exclusive updates!</p>
+        <input type="email" placeholder="Enter your email" id="welcomeEmail">
+        <button onclick="subscribeNewsletter()">Subscribe & Get Discount</button>
+        <p class="modal-small">By subscribing, you agree to our terms and privacy policy</p>
+      </div>
+    </div>
+
+  <div class="wholecontainer">
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <h2 class="mobile-menu-title">Menu</h2>
+            <button class="close-menu" id="closeMenu">
+                <span>&times;</span>
+            </button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li class="mobile-nav-item">
+                <a class="mobile-nav-link" href="home.html">Home</a>
+            </li>
+            <li class="mobile-nav-item">
+                <a class="mobile-nav-link" href="coffee.html">Coffee</a>
+            </li>
+            <li class="mobile-nav-item">
+                <a class="mobile-nav-link" href="brewing.html">Equipments</a>
+            </li>
+            <li class="mobile-nav-item">
+                <a class="mobile-nav-link" href="event.html">Events</a>
+            </li>
+            <li class="mobile-nav-item">
+                <a class="mobile-nav-link" href="subscription.html">Subscriptions</a>
+            </li>
+            <li class="mobile-nav-item">
+                <a class="mobile-nav-link" href="cart.html">Cart</a>
+            </li>
+        </ul>
+    </div>
+    
+    <div class="menu-backdrop" id="menuBackdrop"></div>
+
+    <header>
+      <nav class="navbar">
+        <div class="logo">Bean Boutique</div>
+        <div class="nav-side">
+          <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <ul class="nav-links">
+            <li class="nav-item"><a class="nav-link active" href="home.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="coffee.html">Coffee</a></li>
+            <li class="nav-item"><a class="nav-link" href="brewing.html">Equipments</a></li>
+            <li class="nav-item"><a class="nav-link" href="event.html">Events</a></li>
+            <li class="nav-item"><a class="nav-link" href="subscription.html">Subscriptions</a></li>
+            <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>  
+
+    <div class="quick-promotion-banner">
+      <div class="promo-content">
+        <span class="promo-text">Big savings alert! FREE delivery on all orders above 100,000 MMK.</span>
+      </div>
+    </div>
+
+    <div class="promotion-banner">
+        <div class="promo-text">
+            <span class="promo-title">Weekly Bean Deal</span>
+            <p>Each week, one specific coffee blend or piece of equipment is offered at a 15% discount. <a href="coffee.html">Learn More</a></p>
+        </div>
+    </div>
+
+    <section class="welcome">
+      <div class="container">
+        <h2 class="welcome-title">Welcome to Bean Boutique</h2>
+        <p>Your cozy corner for the best brews and good vibes ☕🌿</p>
+      </div>
+    </section>
+
+    <div class="slideshow-container">
+      <div class="slide fade">
+        <img src="image/coffeepot.webp" alt="Featured Coffee Blends">
+        <div class="slide-text">
+          <h2>Discover Our Premium Coffee Blends</h2>
+          <p>Handpicked beans from Myanmar's finest regions</p>
+          <a href="coffee.html" class="slide-btn">Explore Blends</a>
+        </div>
+      </div>
+
+      <div class="slide fade">
+        <img src="image/beann.jpg" alt="Coffee Brewing Equipment">
+        <div class="slide-text">
+          <h2>Professional Brewing Equipment</h2>
+          <p>Everything you need to brew like a barista at home</p>
+          <a href="brewing.html" class="slide-btn">Shop Equipment</a>
+        </div>
+      </div>
+
+      <div class="slide fade">
+        <img src="image/event.webp" alt="Coffee Events & Workshops">
+        <div class="slide-text">
+          <h2>Join Our Coffee Community</h2>
+          <p>Tasting sessions, brewing workshops, and more</p>
+          <a href="event.html" class="slide-btn">View Events</a>
+        </div>
+      </div>
+
+      <div class="slide fade">
+        <img src="image/offer.webp" alt="Special Offers">
+        <div class="slide-text">
+          <h2>Exclusive Subscriptions</h2>
+          <p>Fresh coffee delivered to your door monthly</p>
+          <a href="subscription.html" class="slide-btn">Subscribe & Save</a>
+        </div>
+      </div>
+
+      <!-- Navigation arrows -->
+      <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+      <!-- Dots -->
+      <div class="dots-container">
+        <span class="dot" onclick="currentSlide(1)"></span> 
+        <span class="dot" onclick="currentSlide(2)"></span> 
+        <span class="dot" onclick="currentSlide(3)"></span> 
+        <span class="dot" onclick="currentSlide(4)"></span> 
+      </div>
+    </div>
+
+    <!-- About Us Section -->
+    <section class="about-us">
+      <div class="container">
+        <span class="about-title">Our Story</span>
+        <p>Bean Boutique began as a small neighborhood café in Mandalay, where we fell in love with the rich coffee culture of Myanmar. For years, we've been serving our community with carefully sourced beans and sharing the art of coffee brewing. Now, we're excited to bring our passion online, offering our unique blends, professional equipment, and coffee expertise to a wider audience.</p>
+        <div class="stats-container">
+          <div class="stat">
+            <h3>5+</h3>
+            <p>Years in Business</p>
+          </div>
+          <div class="stat">
+            <h3>500+</h3>
+            <p>Happy Customers</p>
+          </div>
+          <div class="stat">
+            <h3>12+</h3>
+            <p>Unique Blends</p>
+          </div>
+          <div class="stat">
+            <h3>20+</h3>
+            <p>Events Hosted</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-products">
+      <div class="container">
+        <span class="section-title3">Featured Coffee Blends</span>
+        <p class="section-description">Discover our most popular Myanmar-origin coffees</p>
+        
+        <div class="products-grid">
+          <div class="product-card">
+            <a href="image/myanamr.png" data-fancybox="home-gallery" data-caption="Myanmar Gold Blend">
+              <img src="image/myanamr.png" alt="Myanmar Gold Blend">
+            </a>
+            <div class="product-info">
+              <h3>Myanmar Gold Blend</h3>
+              <p>Rich chocolate & caramel notes</p>
+              <span class="price">16,500 MMK</span>
+              <a href="coffee.html" class="view-btn">View Details</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <a href="image/shan.png" data-fancybox="home-gallery" data-caption="Shan Highlands Blend">
+              <img src="image/shan.png" alt="Shan Highlands Blend">
+            </a>
+            <div class="product-info">
+              <h3>Shan Highlands Blend</h3>
+              <p>Floral aromas with berry notes</p>
+              <span class="price">17,000 MMK</span>
+              <a href="coffee.html" class="view-btn">View Details</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <a href="image/pol.jpg" data-fancybox="home-gallery" data-caption="Maymyo Single Origin">
+              <img src="image/pol.jpg" alt="Maymyo Single Origin">
+            </a>
+            <div class="product-info">
+              <h3>Maymyo Single Origin</h3>
+              <p>Delicate floral & citrus notes</p>
+              <span class="price">19,500 MMK</span>
+              <a href="coffee.html" class="view-btn">View Details</a>
+            </div>
+          </div>
+        </div>
+        <div class="view-all-container">
+          <a href="coffee.html" class="view-all-btn">View All Coffee Blends →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-equipment">
+      <div class="container">
+        <h2 class="section-title3">Brewing Essentials</h2>
+        <p class="section-description">Tools to elevate your coffee experience</p>
+        
+        <div class="products-grid">
+          <div class="product-card">
+            <a href="image/pourover.png" data-fancybox="home-gallery" data-caption="8 Cup Pour Over">
+              <img src="image/pourover.png" alt="Pour Over Brewer">
+            </a>
+            <div class="product-info">
+              <h3>Pour Over Brewer</h3>
+              <p>Perfect for clean, flavorful coffee</p>
+              <span class="price">40,000 MMK</span>
+              <a href="brewing.html" class="view-btn">View Details</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <a href="image/espresso.png" data-fancybox="home-gallery" data-caption="Espresso Machine">
+              <img src="image/espresso.png" alt="Espresso Machine">
+            </a>
+            <div class="product-info">
+              <h3>Espresso Machine</h3>
+              <p>Professional results at home</p>
+              <span class="price">38,000 MMK</span>
+              <a href="brewing.html" class="view-btn">View Details</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <a href="image/aeropress.png" data-fancybox="home-gallery" data-caption="AeroPress">
+              <img src="image/aeropress.png" alt="AeroPress">
+            </a>
+            <div class="product-info">
+              <h3>AeroPress</h3>
+              <p>Versatile and portable brewing</p>
+              <span class="price">39,000 MMK</span>
+              <a href="brewing.html" class="view-btn">View Details</a>
+            </div>
+          </div>
+        </div>
+        <div class="view-all-container">
+          <a href="brewing.html" class="view-all-btn">View All Equipment →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="upcoming-events">
+      <div class="container">
+        <h2 class="section-title3">Upcoming Events</h2>
+        <p class="section-description">Join our coffee community for unique experiences</p>
+        
+        <div class="events-preview">
+          <div class="event-preview-card">
+            <img src="image/tasting.webp" alt="Coffee Tasting Event">
+            <div class="event-preview-info">
+              <h3>Coffee Tasting Experience</h3>
+              <p class="event-date">Nov 15, 2025 | 6:00 PM</p>
+              <p>Guided tasting of single-origin coffees</p>
+              <a href="event.html" class="event-btn">Learn More</a>
+            </div>
+          </div>
+
+          <div class="event-preview-card">
+            <img src="image/brewing2.png" alt="Brewing Masterclass">
+            <div class="event-preview-info">
+              <h3>Brewing Masterclass</h3>
+              <p class="event-date">Dec 2, 2025 | 10:00 AM</p>
+              <p>Master pour-over, French press & AeroPress</p>
+              <a href="event.html" class="event-btn">Learn More</a>
+            </div>
+          </div>
+
+          <div class="event-preview-card">
+            <img src="image/meetroaster.webp" alt="Meet the Roaster">
+            <div class="event-preview-info">
+              <h3>Meet the Roaster</h3>
+              <p class="event-date">Oct 30, 2025 | 4:00 PM</p>
+              <p>Exclusive session with our head roaster</p>
+              <a href="event.html" class="event-btn">Learn More</a>
+            </div>
+          </div>
+        </div>
+        <div class="view-all-container">
+          <a href="event.html" class="view-all-btn">View All Events →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="container">
+        <div class="newsletter-content">
+          <h2 class="newsletter-title">Stay Brew-tifully Updated! ☕</h2>
+          <p>Get the latest on new blends, exclusive offers, and upcoming events</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Your email address" required>
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="map-section" class="map-section hidden" >
+      <div class="containermap">
+        <h2>Visit Our Café</h2>
+        <div class="map-container">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3700.123456789012!2d96.083491!3d21.987654!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xabc123def456ghi7!2sMingalar%20Mandalay!5e0!3m2!1sen!2smm!4v1234567890123!5m2!1sen!2smm" 
+            width="800" 
+            height="400" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+        <div class="location-info">
+          <p><strong>Address:</strong> No. 456, Coffee Lane, 73rd Street, Between 107th & 108th Street, Mandalay, Myanmar</p>
+          <p><strong>Phone:</strong> +95 9 555 123 456</p>
+        </div>
+        <button class="close-map-btn" onclick="hideMap()">Close Map</button>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Bean Boutique</h3>
+          <p>Your cozy corner for the best brews and good vibes ☕🌿</p>
+          <p><a href="javascript:void(0);" onclick="showMap()">Find Us on Map</a></p>
+        </div>
+    
+        <div class="footer-section">
+          <h3>Visit Us</h3>
+          <p>
+            <strong>Address:</strong><br>
+            No. 456, Coffee Lane<br>
+            73rd Street, Between 107th & 108th Street<br>
+            Mandalay, Myanmar
+          </p>
+          <p>
+            <strong>Phone:</strong> +95 9 555 123 456<br>
+            <strong>Email:</strong> info@beanboutique.com.mm
+          </p>
+        </div>
+    
+        <div class="footer-section">
+          <h3>Opening Hours</h3>
+          <p>
+            Mon - Fri: 9:00 AM - 6:00 PM<br>
+            Sat - Sun: 8:00 AM - 6:00 PM
+          </p>
+        </div>
+    
+        <div class="footer-section">
+          <h3>Follow Us</h3>
+          <p>
+            <a href="https://www.instagram.com"><i class="bi bi-instagram"></i> Instagram</a>
+            <a href="https://www.facebook.com"><i class="bi bi-facebook"></i> Facebook</a>
+            <a href="https://www.twitter.com"><i class="bi bi-twitter"></i> Twitter</a>
+          </p>
+        </div>
+      </div>
+
+      <p class="copyright">&copy; 2025 Bean Boutique | All Rights Reserved</p>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+    <script>
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const closeMenu = document.getElementById('closeMenu');
+            const mobileMenu = document.getElementById('mobileMenu');
+            const menuBackdrop = document.getElementById('menuBackdrop');
+            const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+            
+            console.log('Menu toggle:', menuToggle);
+            console.log('Mobile menu:', mobileMenu);
+            console.log('Menu backdrop:', menuBackdrop);
+
+            if (menuToggle) {
+                menuToggle.addEventListener('click', function() {
+                    console.log('Menu toggle clicked');
+                    mobileMenu.classList.add('active');
+                    menuBackdrop.classList.add('active');
+                    menuToggle.classList.add('active');
+                    document.body.style.overflow = 'hidden'; // Prevent scrolling
+                });
+            }
+
+            function closeMobileMenu() {
+                console.log('Closing mobile menu');
+                mobileMenu.classList.remove('active');
+                menuBackdrop.classList.remove('active');
+                if (menuToggle) {
+                    menuToggle.classList.remove('active');
+                }
+                document.body.style.overflow = ''; 
+            }
+    
+            if (closeMenu) {
+                closeMenu.addEventListener('click', closeMobileMenu);
+            }
+    
+            if (menuBackdrop) {
+                menuBackdrop.addEventListener('click', closeMobileMenu);
+            }
+
+            mobileNavLinks.forEach(link => {
+              link.addEventListener('click', closeMobileMenu);
+            });
+
+         
+        });
+ 
+        document.addEventListener('DOMContentLoaded', function() {
+          setTimeout(function() {
+            if (!localStorage.getItem("visited")) {
+                const modal = document.getElementById("welcomeModal");
+                if (modal) {
+                    modal.style.display = "block";
+                    localStorage.setItem("visited", "true");
+                }
+            }
+          }, 1000);
+
+          const closeBtn = document.querySelector(".close");
+          if (closeBtn) {
+            closeBtn.onclick = function() {
+                document.getElementById("welcomeModal").style.display = "none";
+            };
+          }
+
+          window.onclick = function(event) {
+            const modal = document.getElementById("welcomeModal");
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+          }
+    
+          // Initialize Fancybox plugin
+          Fancybox.bind("[data-fancybox]", {
+              // Custom options
+            });
+
+            updateCartCounter();
+
+            //localStorage.removeItem("visited");
+        });
+
+        function subscribeNewsletter() {
+          const email = document.getElementById('welcomeEmail').value;
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    
+          if (email && emailRegex.test(email)) {
+            alert('Thank you for subscribing! Check your email for your 10% discount code.');
+            document.getElementById('welcomeModal').style.display = 'none';
+          } else {
+            alert('Please enter a valid email address.');
+          }
+        } 
+
+        function updateCartCounter() {
+          const cart = JSON.parse(localStorage.getItem('cart')) || [];
+          const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+          const counter = document.querySelector('.cart-counter');
+    
+          if (counter) {
+            counter.textContent = totalItems;
+            counter.style.display = totalItems > 0 ? 'inline-block' : 'none';
+          }
+        }
+
+        function showMap() {
+          const mapSection = document.getElementById('map-section');
+          mapSection.classList.remove('hidden');
+          mapSection.style.display = 'block';
+          mapSection.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function hideMap() {
+          const mapSection = document.getElementById('map-section');
+          mapSection.classList.add('hidden');
+        }
+
+
+        let slideIndex = 1;
+        showSlides(slideIndex);
+
+        function plusSlides(n) {
+          showSlides(slideIndex += n);
+        }
+
+        function currentSlide(n) {
+          showSlides(slideIndex = n);
+        }
+
+        function showSlides(n) {
+          let i;
+          let slides = document.getElementsByClassName("slide");
+          let dots = document.getElementsByClassName("dot");
+          if (n > slides.length) { slideIndex = 1 }
+          if (n < 1) { slideIndex = slides.length }
+          for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+          }
+          for (i = 0; i < dots.length; i++) {
+            dots[i].className = dots[i].className.replace(" active", "");
+          }
+          slides[slideIndex - 1].style.display = "block";
+          dots[slideIndex - 1].className += " active";
+        }
+
+        setInterval(() => {
+          plusSlides(1);
+        }, 5000);
+  </script>
+
+</body>
+</html>

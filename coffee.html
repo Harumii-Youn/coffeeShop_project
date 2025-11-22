@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="initial-scale=1, maximum-scale=1">
+  <title>Bean Boutique - Premium Coffee Shop</title>
+  <meta name="keywords" content="coffee, boutique, brewing equipment, coffee events, Myanmar coffee">
+  <meta name="description" content="Bean Boutique - Your cozy corner for the best brews and good vibes. Premium coffee blends, brewing equipment, and coffee events.">
+  <meta name="author" content="Bean Boutique">
+  <link rel="stylesheet" type="text/css" href="bontique.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=EB+Garamond:ital,wght@1,400..800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fugaz+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Kablammo:MORF@16&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css">
+</head>
+<body>
+
+  <div class="wholecontainer">
+
+    <div class="mobile-menu-overlay" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <h2 class="mobile-menu-title">Menu</h2>
+            <button class="close-menu" id="closeMenu">
+                <span>&times;</span>
+            </button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li class="mobile-nav-item">
+                <a class="mobile-nav-link" href="home.html">Home</a>
+            </li>
+            <li class="mobile-nav-item">
+                <a class="mobile-nav-link" href="coffee.html">Coffee</a>
+            </li>
+            <li class="mobile-nav-item">
+                <a class="mobile-nav-link" href="brewing.html">Equipments</a>
+            </li>
+            <li class="mobile-nav-item">
+                <a class="mobile-nav-link" href="event.html">Events</a>
+            </li>
+            <li class="mobile-nav-item">
+                <a class="mobile-nav-link" href="subscription.html">Subscriptions</a>
+            </li>
+            <li class="mobile-nav-item">
+                <a class="mobile-nav-link" href="cart.html">Cart</a>
+            </li>
+        </ul>
+    </div>
+    
+    <div class="menu-backdrop" id="menuBackdrop"></div>
+
+    <header>
+      <nav class="navbar">
+        <div class="logo">Bean Boutique</div>
+        <div class="nav-side">
+          <div class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <ul class="nav-links">
+            <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link active" href="coffee.html">Coffee</a></li>
+            <li class="nav-item"><a class="nav-link" href="brewing.html">Equipments</a></li>
+            <li class="nav-item"><a class="nav-link" href="event.html">Events</a></li>
+            <li class="nav-item"><a class="nav-link" href="subscription.html">Subscriptions</a></li>
+            <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header> 
+
+    <div class="quick-promotion-banner">
+      <div class="promo-content">
+        <span class="promo-text">Big savings alert! FREE delivery on all orders above 100,000 MMK.</span>
+      </div>
+    </div>
+
+    <div class="promotion-banner">
+        <div class="promo-text">
+            <span class="promo-title">Weekly Bean Deal</span>
+            <p>Each week, one specific coffee blend or piece of equipment is offered at a 15% discount. <a href="coffee.html">Learn More</a></p>
+        </div>
+    </div>
+
+    <section class="coffee-page">
+      <div class="container">
+        <div class="page-header">
+          <span class="about-title">Our Premium Coffee Selection</span>
+          <p>Discover our unique blends and single-origin coffees, carefully sourced from the world's best regions</p>
+        </div>
+        
+        <!-- Plugin 2: Animated Text Search -->
+        <div class="search-container">
+          <input type="text" id="coffeeSearch" class="search-box" placeholder="🔍 Search for coffee blends...">
+          <i class="bi bi-search search-icon"></i>
+        </div> 
+
+        <div class="coffee-categories">
+          <button class="category-btn active" data-category="all">All Coffee Blends</button>
+          <button class="category-btn" data-category="blends">Unique Blends</button>
+          <button class="category-btn" data-category="single">Single Origin</button>
+        </div>
+
+        <div class="coffee-section" id="blends-section">
+          <h2 class="section-title3">Unique Blends</h2>
+          <p class="section-description">Our carefully crafted blends combining the best of Myanmar's coffee regions</p>
+          
+          <div class="coffee-grid" id="blendsGrid">
+            <div class="coffee-card" data-name="myanmar gold blend" data-origin="myanmar" data-notes="chocolate caramel smooth" data-category="blends">
+              <a href="image/myanamr.png" data-fancybox="gallery" data-caption="Myanmar Gold Blend - Rich and balanced">
+                <img src="image/myanamr.png" alt="Myanmar Gold Blend" class="coffee-image">
+              </a>
+              <div class="coffee-info">
+                <h3>Myanmar Gold Blend</h3>
+                <span class="coffee-origin">Myanmar - Blend of Shan & Mandalay</span>
+                <div class="tasting-notes">
+                  <span class="note-tag">Chocolate</span>
+                  <span class="note-tag">Caramel</span>
+                  <span class="note-tag">Smooth</span>
+                </div>
+                <p class="coffee-description">A premium blend combining beans from Shan Highlands and Mandalay region for a perfectly balanced cup.</p>
+                <div class="brewing-methods">
+                  <strong>Brewing Methods:</strong> Espresso, French Press, Pour Over
+                </div>
+                <div class="coffee-details">
+                  <span class="coffee-price">16,500 MMK</span>
+                  <button class="add-to-cart">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          
+            <div class="coffee-card" data-name="mandalay sunset blend" data-origin="myanmar" data-notes="nutty citrus medium" data-category="blends">
+              <a href="image/mdy.png" data-fancybox="gallery" data-caption="Mandalay Sunset Blend - Nutty with citrus notes">
+                <img src="image/mdy.png" alt="Mandalay Sunset Blend" class="coffee-image">
+              </a>
+              <div class="coffee-info">
+                <h3>Mandalay Sunset Blend</h3>
+                <span class="coffee-origin">Myanmar - Mandalay Region Blend</span>
+                <div class="tasting-notes">
+                  <span class="note-tag">Nutty</span>
+                  <span class="note-tag">Medium Body</span>
+                  <span class="note-tag">Citrus</span>
+                </div>
+                <p class="coffee-description">A harmonious blend with nutty characteristics and a surprising citrus finish that delights the palate.</p>
+                <div class="brewing-methods">
+                  <strong>Brewing Methods:</strong> Pour Over, Aeropress, Drip
+                </div>
+                <div class="coffee-details">
+                  <span class="coffee-price">15,500 MMK</span>
+                  <button class="add-to-cart">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          
+            <div class="coffee-card" data-name="irrawaddy river blend" data-origin="myanmar" data-notes="spicy earthy full" data-category="blends">
+              <a href="image/irrawady.png" data-fancybox="gallery" data-caption="Irrawaddy River Blend - Spicy and earthy">
+                <img src="image/irrawady.png" alt="Irrawaddy River Blend" class="coffee-image">
+              </a>
+              <div class="coffee-info">
+                <h3>Irrawaddy River Blend</h3>
+                <span class="coffee-origin">Myanmar - Multiple Regions</span>
+                <div class="tasting-notes">
+                  <span class="note-tag">Spicy</span>
+                  <span class="note-tag">Earthy</span>
+                  <span class="note-tag">Full Body</span>
+                </div>
+                <p class="coffee-description">A bold blend with distinctive spicy notes and earthy undertones, reminiscent of Myanmar's rich soil.</p>
+                <div class="brewing-methods">
+                  <strong>Brewing Methods:</strong> French Press, Moka Pot, Cold Brew
+                </div>
+                <div class="coffee-details">
+                  <span class="coffee-price">18,000 MMK</span>
+                  <button class="add-to-cart">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          
+            <div class="coffee-card" data-name="shan highlands blend" data-origin="myanmar" data-notes="floral berry bright" data-category="blends">
+              <a href="image/shan.png" data-fancybox="gallery" data-caption="Shan Highlands Blend - Floral and bright">
+                <img src="image/shan.png" alt="Shan Highlands Blend" class="coffee-image">
+              </a>
+              <div class="coffee-info">
+                <h3>Shan Highlands Blend</h3>
+                <span class="coffee-origin">Myanmar - Shan State Blend</span>
+                <div class="tasting-notes">
+                  <span class="note-tag">Floral</span>
+                  <span class="note-tag">Berry</span>
+                  <span class="note-tag">Bright</span>
+                </div>
+                <p class="coffee-description">A carefully curated blend from the high altitudes of Shan State, offering floral aromas and berry notes.</p>
+                <div class="brewing-methods">
+                  <strong>Brewing Methods:</strong> Pour Over, Siphon, Aeropress
+                </div>
+                <div class="coffee-details">
+                  <span class="coffee-price">17,000 MMK</span>
+                  <button class="add-to-cart">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="coffee-section" id="single-section">
+          <h2 class="section-title3">Single Origin</h2>
+          <p class="section-description">Pure expressions of Myanmar's diverse coffee-growing regions</p>
+        
+          <div class="coffee-grid" id="singleOriginGrid">
+            <div class="coffee-card" data-name="maymyo single origin" data-origin="myanmar" data-notes="citrus floral delicate" data-category="single">
+              <a href="image/pol.jpg" data-fancybox="gallery" data-caption="Maymyo Single Origin - Delicate and floral">
+                <img src="image/pol.jpg" alt="Maymyo Single Origin" class="coffee-image">
+              </a>
+              <div class="coffee-info">
+                <h3>Maymyo Single Origin</h3>
+                <span class="coffee-origin">Myanmar - Pyin Oo Lwin (Maymyo)</span>
+                <div class="tasting-notes">
+                  <span class="note-tag">Citrus</span>
+                  <span class="note-tag">Floral</span>
+                  <span class="note-tag">Delicate</span>
+                </div>
+                <p class="coffee-description">Grown in the cool climate of Pyin Oo Lwin, this coffee offers delicate floral notes with a bright citrus finish.</p>
+                <div class="brewing-methods">
+                  <strong>Brewing Methods:</strong> Pour Over, Siphon, Aeropress
+                </div>
+                <div class="coffee-details">
+                  <span class="coffee-price">19,500 MMK</span>
+                  <button class="add-to-cart">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+         
+            <div class="coffee-card" data-name="shan state single origin" data-origin="myanmar" data-notes="stone fruit honey smooth" data-category="single">
+              <a href="image/shanbean.jpg" data-fancybox="gallery" data-caption="Shan State Single Origin - Fruity and smooth">
+                <img src="image/shanbean.jpg" alt="Shan State Single Origin" class="coffee-image">
+              </a>
+              <div class="coffee-info">
+                <h3>Shan State Single Origin</h3>
+                <span class="coffee-origin">Myanmar - Southern Shan State</span>
+                <div class="tasting-notes">
+                  <span class="note-tag">Stone Fruit</span>
+                  <span class="note-tag">Honey</span>
+                  <span class="note-tag">Smooth</span>
+                </div>
+                <p class="coffee-description">From the high elevations of Southern Shan State, this coffee features stone fruit notes and a honey-like sweetness.</p>
+                <div class="brewing-methods">
+                  <strong>Brewing Methods:</strong> Pour Over, French Press, Chemex
+                </div>
+                <div class="coffee-details">
+                  <span class="coffee-price">20,000 MMK</span>
+                  <button class="add-to-cart">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          
+            <div class="coffee-card" data-name="mandalay region single origin" data-origin="myanmar" data-notes="chocolate nutty bold" data-category="single">
+              <a href="image/mdybean.webp" data-fancybox="gallery" data-caption="Mandalay Region Single Origin - Chocolate and bold">
+                <img src="image/mdybean.webp" alt="Mandalay Region Single Origin" class="coffee-image">
+              </a>
+              <div class="coffee-info">
+                <h3>Mandalay Region Single Origin</h3>
+                <span class="coffee-origin">Myanmar - Mandalay Region</span>
+                <div class="tasting-notes">
+                  <span class="note-tag">Chocolate</span>
+                  <span class="note-tag">Nutty</span>
+                  <span class="note-tag">Bold</span>
+                </div>
+                <p class="coffee-description">A bold and full-bodied coffee from the Mandalay region with distinct chocolate and nutty characteristics.</p>
+                <div class="brewing-methods">
+                  <strong>Brewing Methods:</strong> Espresso, French Press, Moka Pot
+                </div>
+                <div class="coffee-details">
+                  <span class="coffee-price">17,000 MMK</span>
+                  <button class="add-to-cart">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+       
+            <div class="coffee-card" data-name="chin hills single origin" data-origin="myanmar" data-notes="berry winey complex" data-category="single">
+              <a href="image/chin.jpg" data-fancybox="gallery" data-caption="Chin Hills Single Origin - Berry and complex">
+                <img src="image/chin.jpg" alt="Chin Hills Single Origin" class="coffee-image">
+              </a>
+              <div class="coffee-info">
+                <h3>Chin Hills Single Origin</h3>
+                <span class="coffee-origin">Myanmar - Chin State</span>
+                <div class="tasting-notes">
+                  <span class="note-tag">Berry</span>
+                  <span class="note-tag">Winey</span>
+                  <span class="note-tag">Complex</span>
+                </div>
+                <p class="coffee-description">From the remote Chin Hills, this complex coffee offers distinctive berry notes and a wine-like acidity.</p>
+                <div class="brewing-methods">
+                  <strong>Brewing Methods:</strong> Pour Over, Siphon, Cold Brew
+                </div>
+                <div class="coffee-details">
+                  <span class="coffee-price">21,000 MMK</span>
+                  <button class="add-to-cart">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div> 
+      </div>
+    </section>
+
+    <section id="map-section" class="map-section hidden">
+      <div class="containermap">
+        <h2>Find Us on the Map</h2>
+        <div class="map-container">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3700.123456789012!2d96.083491!3d21.987654!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xabc123def456ghi7!2sMingalar%20Mandalay!5e0!3m2!1sen!2smm!4v1234567890123!5m2!1sen!2smm" 
+            width="800" 
+            height="400" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+        <div class="location-info">
+          <p><strong>Address:</strong> No. 456, Coffee Lane, 73rd Street, Between 107th & 108th Street, Mandalay, Myanmar</p>
+          <p><strong>Phone:</strong> +95 9 555 123 456</p>
+        </div>
+        <button class="close-map-btn" onclick="hideMap()">Close Map</button>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Bean Boutique</h3>
+          <p>Your cozy corner for the best brews and good vibes ☕🌿</p>
+          <p><a href="javascript:void(0);" onclick="showMap()">Find Us on Map</a></p>
+        </div>
+    
+        <div class="footer-section">
+          <h3>Visit Us</h3>
+          <p>
+            <strong>Address:</strong><br>
+            No. 456, Coffee Lane<br>
+            73rd Street, Between 107th & 108th Street<br>
+            Mandalay, Myanmar
+          </p>
+          <p>
+            <strong>Phone:</strong> +95 9 555 123 456<br>
+            <strong>Email:</strong> info@beanboutique.com.mm
+          </p>
+        </div>
+    
+        <div class="footer-section">
+          <h3>Opening Hours</h3>
+          <p>
+            Mon - Fri: 9:00 AM - 6:00 PM<br>
+            Sat - Sun: 8:00 AM - 6:00 PM
+          </p>
+        </div>
+    
+        <div class="footer-section">
+          <h3>Follow Us</h3>
+          <p>
+            <a href="https://www.instagram.com"><i class="bi bi-instagram"></i> Instagram</a>
+            <a href="https://www.facebook.com"><i class="bi bi-facebook"></i> Facebook</a>
+            <a href="https://www.twitter.com"><i class="bi bi-twitter"></i> Twitter</a>
+          </p>
+        </div>
+      </div>
+
+      <p class="copyright">&copy; 2025 Bean Boutique | All Rights Reserved</p>
+    </footer>
+  </div>
+
+  <div id="cartModal" class="cart-modal">
+    <div class="cart-modal-content">
+        <span class="close-modal" onclick="closeCartModal()">&times;</span>
+        <h3>Select Size</h3>
+        <div class="size-options">
+            <div class="size-option" data-size="12oz" data-price-multiplier="1">
+                <h4>12oz</h4>
+                <div class="size-price" id="price12oz"></div>
+                <button class="add-btn" onclick="addToCart('12oz')">Add</button>
+            </div>
+            <div class="size-option" data-size="16oz" data-price-multiplier="1.25">
+                <h4>16oz</h4>
+                <div class="size-price" id="price16oz"></div>
+                <button class="add-btn" onclick="addToCart('16oz')">Add</button>
+            </div>
+            <div class="size-option" data-size="18oz" data-price-multiplier="1.5">
+                <h4>18oz</h4>
+                <div class="size-price" id="price18oz"></div>
+                <button class="add-btn" onclick="addToCart('18oz')">Add</button>
+            </div>
+        </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+  <script>
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const closeMenu = document.getElementById('closeMenu');
+            const mobileMenu = document.getElementById('mobileMenu');
+            const menuBackdrop = document.getElementById('menuBackdrop');
+            const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+            
+            console.log('Menu toggle:', menuToggle);
+            console.log('Mobile menu:', mobileMenu);
+            console.log('Menu backdrop:', menuBackdrop);
+
+            if (menuToggle) {
+                menuToggle.addEventListener('click', function() {
+                    console.log('Menu toggle clicked');
+                    mobileMenu.classList.add('active');
+                    menuBackdrop.classList.add('active');
+                    menuToggle.classList.add('active');
+                    document.body.style.overflow = 'hidden'; 
+                });
+            }
+
+            function closeMobileMenu() {
+                console.log('Closing mobile menu');
+                mobileMenu.classList.remove('active');
+                menuBackdrop.classList.remove('active');
+                if (menuToggle) {
+                    menuToggle.classList.remove('active');
+                }
+                document.body.style.overflow = ''; 
+            }
+    
+            if (closeMenu) {
+                closeMenu.addEventListener('click', closeMobileMenu);
+            }
+    
+            if (menuBackdrop) {
+                menuBackdrop.addEventListener('click', closeMobileMenu);
+            }
+
+            mobileNavLinks.forEach(link => {
+              link.addEventListener('click', closeMobileMenu);
+            });
+
+         
+        });
+
+        Fancybox.bind("[data-fancybox]", {
+          // Custom options can go here
+        });
+    
+        function showMap() {
+          const mapSection = document.getElementById('map-section');
+          mapSection.classList.remove('hidden'); 
+          mapSection.style.display = 'block';
+          mapSection.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function hideMap() {
+          const mapSection = document.getElementById('map-section');
+          mapSection.classList.add('hidden'); 
+        }
+    
+        document.addEventListener('DOMContentLoaded', function() {
+          const searchInput = document.getElementById('coffeeSearch');
+          const coffeeCards = document.querySelectorAll('.coffee-card');
+          const categoryButtons = document.querySelectorAll('.category-btn');
+          const blendsSection = document.getElementById('blends-section');
+          const singleSection = document.getElementById('single-section');
+      
+          searchInput.addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            let hasResults = false;
+        
+            coffeeCards.forEach(card => {
+              const coffeeName = card.getAttribute('data-name').toLowerCase();
+              const coffeeOrigin = card.getAttribute('data-origin').toLowerCase();
+              const coffeeNotes = card.getAttribute('data-notes').toLowerCase();
+          
+              if (coffeeName.includes(searchTerm) || 
+                  coffeeOrigin.includes(searchTerm) || 
+                  coffeeNotes.includes(searchTerm)) {
+                card.style.display = 'block';
+                hasResults = true;
+              } else {
+                card.style.display = 'none';
+              }
+            });
+        
+            const noResults = document.getElementById('noResults');
+            if (!hasResults) {
+              if (!noResults) {
+                const noResultsMsg = document.createElement('div');
+                noResultsMsg.id = 'noResults';
+                noResultsMsg.className = 'no-results';
+                noResultsMsg.innerHTML = '<p>No coffee blends found matching your search. Try different keywords.</p>';
+                document.querySelector('.coffee-grid').appendChild(noResultsMsg);
+              }
+            } else if (noResults) {
+            noResults.remove();
+            }
+          });
+
+          categoryButtons.forEach(button => {
+            button.addEventListener('click', function() {
+              categoryButtons.forEach(btn => btn.classList.remove('active'));
+              this.classList.add('active');
+          
+              const category = this.getAttribute('data-category');
+              if (category === 'all') {
+                blendsSection.style.display = 'block';
+                singleSection.style.display = 'block';
+              } else if (category === 'blends') {
+                blendsSection.style.display = 'block';
+                singleSection.style.display = 'none';
+              } else if (category === 'single') {
+                blendsSection.style.display = 'none';
+                singleSection.style.display = 'block';
+              }
+          
+              // Show/hide individual cards for search compatibility
+              coffeeCards.forEach(card => {
+                const cardCategory = card.getAttribute('data-category');
+            
+                if (category === 'all' || category === cardCategory) {
+                  card.style.display = 'block';
+                } else {
+                  card.style.display = 'none';
+                }
+              });
+            });
+          });
+        });
+
+        let currentProduct = null;
+
+
+        function showCartModal(productName, productPrice, productImage, productCategory) 
+        {
+          currentProduct = {
+            name: productName,
+            basePrice: productPrice,
+            image: productImage,
+            category: productCategory
+          };
+
+          // Update modal prices
+          document.getElementById('price12oz').textContent = formatPrice(productPrice);
+          document.getElementById('price16oz').textContent = formatPrice(productPrice * 1.25);
+          document.getElementById('price18oz').textContent = formatPrice(productPrice * 1.5);
+
+          // Show modal
+          document.getElementById('cartModal').style.display = 'flex';
+        }
+
+        function closeCartModal() {
+          document.getElementById('cartModal').style.display = 'none';
+          currentProduct = null;
+        }
+
+        function addToCart(size) {
+          if (!currentProduct) return;
+
+          const priceMultipliers = {
+            '12oz': 1,
+            '16oz': 1.25,
+            '18oz': 1.5
+          };
+
+          const finalPrice = currentProduct.basePrice * priceMultipliers[size];
+
+          const cartItem = {
+            name: currentProduct.name,
+            basePrice: currentProduct.basePrice,
+            price: finalPrice,
+            image: currentProduct.image,
+            size: size,
+            quantity: 1,
+            category: currentProduct.category
+          };
+
+          // Get existing cart or create new one
+          const cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+          // Check if item already exists in cart
+          const existingItemIndex = cart.findIndex(item => 
+            item.name === cartItem.name && item.size === cartItem.size
+          );
+
+          if (existingItemIndex > -1) {
+            cart[existingItemIndex].quantity += 1;
+          } else {
+            cart.push(cartItem);
+          }
+
+          // Save to localStorage
+          localStorage.setItem('cart', JSON.stringify(cart));
+
+          // Update cart counter
+          updateCartCounter();
+
+          // Close modal and redirect to cart page
+          closeCartModal();
+          showAddToCartConfirmation(currentProduct.name); 
+        }
+
+        function showAddToCartConfirmation(productName) {
+          if (confirm(`${productName} added to cart! Would you like to go to the cart page?`)) {
+            window.location.href = 'cart.html';
+          }
+        }
+
+        function formatPrice(price) {
+          return price.toLocaleString('en-US') + ' MMK';
+        }
+
+        function updateCartCounter() {
+          const cart = JSON.parse(localStorage.getItem('cart')) || [];
+          const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+    
+          // Update cart counter in navigation
+          let counter = document.querySelector('.cart-counter');
+          if (!counter) {
+            const cartLink = document.querySelector('a[href="cart.html"]');
+            if (cartLink) {
+                counter = document.createElement('span');
+                counter.className = 'cart-counter';
+                cartLink.appendChild(counter);
+            }
+          }
+    
+          if (counter) {
+            counter.textContent = totalItems;
+            counter.style.display = totalItems > 0 ? 'flex' : 'none';
+          }
+        }
+
+        // Add event listeners to "Add to Cart" buttons
+        document.addEventListener('DOMContentLoaded', function() {
+          updateCartCounter();
+    
+          document.querySelectorAll('.add-to-cart').forEach(button => {
+            button.addEventListener('click', function() {
+                const card = this.closest('.coffee-card');
+                const productName = card.querySelector('h3').textContent;
+                const productPrice = parseInt(card.querySelector('.coffee-price').textContent.replace(/[^0-9]/g, ''));
+                const productImage = card.querySelector('img').src;
+                const productCategory = card.getAttribute('data-category') || 'coffee';
+            
+                showCartModal(productName, productPrice, productImage, productCategory);
+            });
+          });
+    
+          // Size option hover effects
+          document.querySelectorAll('.size-option').forEach(option => {
+            option.addEventListener('mouseenter', function() {
+            this.querySelector('.add-btn').style.display = 'inline-block';
+            });
+        
+            option.addEventListener('mouseleave', function() {
+                this.querySelector('.add-btn').style.display = 'none';
+            });
+          });
+        });
+
+        // Close modal when clicking outside
+        window.addEventListener('click', function(event) {
+          const modal = document.getElementById('cartModal');
+          if (event.target === modal) {
+            closeCartModal();
+          }
+        });
+  </script>
+</body>
+</html>
